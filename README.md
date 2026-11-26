@@ -53,7 +53,6 @@ curl -s "$URL/api/ask" -H "X-API-Key: $APP_API_KEY" -H 'Content-Type: applicatio
 - Give the service at least 1 GB of memory; the embedding model runs in-process.
 - Changing the embedding model's dimensions means recreating the `vector_store` table.
 - Keep `APP_API_KEY` set on any public deployment. The question page stores the key in your browser only.
-- Written answers via OpenAI are supported but were not tested against a live OpenAI account for this release.
 
 ## Run locally
 
